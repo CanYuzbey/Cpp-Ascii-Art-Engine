@@ -1,0 +1,17 @@
+
+# Binaries
+*.exe
+*.out
+ascii_app
+ascii_art
+
+# Object files
+*.o
+obj/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
