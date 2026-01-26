@@ -40,8 +40,6 @@ Run the engine:
 
 | Original Input | ASCII Output (Screenshot) |
 | :---: | :---: |
-| ![Car](examples/car.png) | *[Paste Screenshot Here]* |
-| ![Flower](examples/flower.png) | *[Paste Screenshot Here]* |
-| ![House](examples/house.png) | *[Paste Screenshot Here]* |
-
-> **Note on Screenshots:** For the best viewing experience on GitHub, we recommend taking a screenshot of your terminal output and using that in the gallery, rather than pasting raw text, to ensure consistent rendering across different screen sizes.
+| ![Car](examples/car.png) | ![Car ASCII](examples/car_screenshot.png) |
+| ![Flower](examples/flower.png) | ![Flower ASCII](examples/flower_screenshot.png) |
+| ![House](examples/house.png) | ![House ASCII](examples/house_screenshot.png) |
