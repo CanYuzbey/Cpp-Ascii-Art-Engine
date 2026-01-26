@@ -43,3 +43,4 @@ Run the engine:
 | ![Car](examples/car.png) | ![Car ASCII](examples/car_screenshot.png) |
 | ![Flower](examples/flower.png) | ![Flower ASCII](examples/flower_screenshot.png) |
 | ![House](examples/house.png) | ![House ASCII](examples/house_screenshot.png) |
+| ![Test](examples/test.jpg) | ![Test ASCII](examples/test_screenshot.png) |
