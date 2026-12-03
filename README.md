@@ -2,11 +2,11 @@
 
 ![License](https://img.shields.io/badge/license-MIT-blue.svg) ![Language](https://img.shields.io/badge/language-C%2B%2B17-blue.svg) ![Platform](https://img.shields.io/badge/platform-CLI-orange.svg)
 
-A high-performance, command-line interface (CLI) tool written in C++17 that converts images into ASCII art with professional-grade accuracy.
+A command-line (CLI) tool written in C++17 that converts images into ASCII art. Images are loaded with the `stb_image` library.
 
 ## Algorithm
 
-This engine moves beyond simple pixel averaging to deliver superior visual fidelity:
+Instead of simple pixel averaging, the engine uses three steps:
 
 1.  **Perceived Luminance Mapping**: Instead of standard averaging, we use the Rec. 709 luminance formula to match human color perception:
     $$L = 0.2126R + 0.7152G + 0.0722B$$
