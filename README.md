@@ -1,6 +1,4 @@
-# C++ High-Performance ASCII Art Engine
-
-![License](https://img.shields.io/badge/license-MIT-blue.svg) ![Language](https://img.shields.io/badge/language-C%2B%2B17-blue.svg) ![Platform](https://img.shields.io/badge/platform-CLI-orange.svg)
+# C++ ASCII Art Engine
 
 A command-line (CLI) tool written in C++17 that converts images into ASCII art. Images are loaded with the `stb_image` library.
 
@@ -14,7 +12,7 @@ Instead of simple pixel averaging, the engine uses three steps:
 
 2.  **Aspect Ratio Correction**: Terminal characters are typically non-square (taller than they are wide). To prevent the output image from looking stretched, the engine automatically downsamples vertical pixels to compensate for the font aspect ratio.
 
-3.  **Automatic Contrast Normalization**: The pixel data is dynamically stretched to utilize the full range of the density character set, ensuring deep blacks and bright whites regardless of the input image's lighting.
+3.  **Automatic Contrast Normalization**: The pixel data is dynamically stretched to utilize the full range of the density character set, so low-contrast images also use the whole character range.
 
 ## Usage
 
